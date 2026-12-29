@@ -10,4 +10,6 @@ included_files = ["node_modules/.geo/**"]
 
 [[plugins]]
 package = "@netlify/plugin-nextjs"
-package = "@netlify/plugin-prisma"
+
+[[plugins]]
+  package = "@netlify/plugin-prisma"
