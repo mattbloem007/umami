@@ -1,6 +1,9 @@
 [build]
-  command = "pnpm prisma generate && pnpm next build"
-  publish = "out"
+  command = "pnpm build:docker"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
   
 [functions]
 included_files = ["node_modules/.geo/**"]
