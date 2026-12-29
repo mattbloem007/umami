@@ -3,8 +3,7 @@
   publish = "out"
 
 [build.environment]
-  DATABASE_URL = "postgresql://postgres.fnbirzdybmimrgzwmwcp:40P7UcgY9fNhLu@db.fnbirzdybmimrgzwmwcp.supabase.co:5432/postgres?sslmode=require
-"
+  DATABASE_URL = "postgresql://postgres.fnbirzdybmimrgzwmwcp:40P7UcgY9fNhLu@db.fnbirzdybmimrgzwmwcp.supabase.co:5432/postgres?sslmode=require"
   
 [functions]
 included_files = ["node_modules/.geo/**"]
