@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm next build"
+  command = "pnpm prisma generate && pnpm next build"
   publish = "out"
 
 [build.environment]
